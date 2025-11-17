@@ -1,0 +1,18 @@
+:root{
+  --bg: #F5F7FA;
+  --accent: #2C7A7B;
+  --card: #FFFFFF;
+  --muted:#6B7280;
+}
+body{ margin:0; font-family: Inter, system-ui, Arial; background:var(--bg); color:#0f172a; }
+.app{ max-width:900px; margin:28px auto; padding:20px; }
+.header{ text-align:center; padding:24px 0; }
+.header h1{ margin:0; font-size:2rem; color:var(--accent); }
+.tagline{ margin:6px 0 0; color:var(--muted); }
+.about, .destinations, .goals{ background:var(--card); padding:18px; border-radius:12px; margin-top:18px; box-shadow:0 6px 18px rgba(12,18,24,0.06); }
+.cards{ display:grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap:12px; margin-top:12px; }
+.card{ padding:12px; border-radius:10px; background:linear-gradient(180deg, #ffffff, #f8fafc); border:1px solid rgba(15,23,42,0.04); }
+.card h3{ margin:0 0 8px 0; color:#0b5560; }
+.card .why{ margin-top:8px; color:var(--muted); font-size:0.95rem; }
+.goals ul{ margin:0; padding-left:20px; color:var(--muted); }
+.footer{ text-align:center; margin-top:14px; color:var(--muted); font-size:0.9rem; }
