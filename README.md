@@ -3,8 +3,8 @@
 A React application showcasing my travel bucket list, built with Vite.
 
 ## Links
-- **GitHub Repository:** REPLACE_WITH_YOUR_GITHUB_REPO_LINK
-- **Live Website:** REPLACE_WITH_YOUR_DEPLOYMENT_LINK
+- **GitHub Repository:** https://github.com/ksmuhammadabdullahs95-lab/dream-destinations.git
+- **Live Website:** https://frolicking-belekoy-31c4f5.netlify.app/
 
 ## Run Locally
 1. Clone the repository
